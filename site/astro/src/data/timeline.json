@@ -2,8 +2,8 @@
   "years": [
     {
       "year": 2026,
-      "release_count": 38,
-      "milestone_count": 18,
+      "release_count": 45,
+      "milestone_count": 20,
       "events": [
         {
           "type": "milestone",
@@ -18,14 +18,35 @@
         },
         {
           "type": "milestone",
+          "date": "2026-12-12",
+          "label": {
+            "ja": "VoiSona 歌声ライブラリ「七柊」(CV:ななひら) 発売予定",
+            "en": "VoiSona singing voice library \"Nanahi\" (CV: Nanahira) scheduled for release",
+            "zh": "VoiSona 歌聲庫「七柊」(CV:ななひら) 預定發售"
+          },
+          "category": "media",
+          "link": "https://voisona.com/song/artist/nanahi_ja_JP/"
+        },
+        {
+          "type": "milestone",
           "date": "2026-12-08",
           "label": {
-            "ja": "新作ゲーム『PUKEY GODDESS SHOT TRICK』(Alliance Arts × WHO YOU) 発売予定 — ななひら CV 担当",
-            "en": "Game \"PUKEY GODDESS SHOT TRICK\" (Alliance Arts × WHO YOU) scheduled for release — Nanahira voices a character",
-            "zh": "新作遊戲『PUKEY GODDESS SHOT TRICK』(Alliance Arts × WHO YOU) 預定發售 — ななひら 擔任 CV"
+            "ja": "新作ゲーム『PUKEY GODDESS SHOT TRICK』(Alliance Arts × WHO YOU) 発売 — ななひら ファム・スール役 CV",
+            "en": "Game \"PUKEY GODDESS SHOT TRICK\" (Alliance Arts × WHO YOU) released — Nanahira voices ファム・スール",
+            "zh": "新作遊戲『PUKEY GODDESS SHOT TRICK』(Alliance Arts × WHO YOU) 發售 — ななひら 擔任ファム・スール CV"
           },
           "category": "release",
           "link": "https://store.steampowered.com/app/4150720/"
+        },
+        {
+          "type": "release",
+          "date": "2026-12-05",
+          "album_id": "DIG-SINGLE-060"
+        },
+        {
+          "type": "release",
+          "date": "2026-11-22",
+          "album_id": "DIG-COV-003"
         },
         {
           "type": "milestone",
@@ -39,12 +60,17 @@
           "link": "https://amusementexpo.jp/musicfes/"
         },
         {
+          "type": "release",
+          "date": "2026-11-06",
+          "album_id": "165399"
+        },
+        {
           "type": "milestone",
           "date": "2026-11-06",
           "label": {
-            "ja": "劇場アニメ『GROTESQQQUE-グロテスク-』公開予定（GTQ1『エリィアンズ』参加アーティスト）",
-            "en": "Anime film GROTESQQQUE scheduled to open in theaters (participating artist, GTQ1 \"Ellyans\")",
-            "zh": "動畫電影『GROTESQQQUE-グロテスク-』預定上映（GTQ1『エリィアンズ』參加歌手）"
+            "ja": "劇場アニメ『GROTESQQQUE-グロテスク-』公開 — GTQ1『エリィアンズ』劇中歌「orz」「pavilion」歌唱",
+            "en": "Anime film GROTESQQQUE opened in theaters — sings insert songs \"orz\" and \"pavilion\" in GTQ1 \"Ellyans\"",
+            "zh": "動畫電影『GROTESQQQUE-グロテスク-』上映 — 演唱 GTQ1『エリィアンズ』劇中曲「orz」「pavilion」"
           },
           "category": "media",
           "link": "https://movie-gtq123.com/"
@@ -70,6 +96,16 @@
           "album_id": "DIG-HUNT-196"
         },
         {
+          "type": "release",
+          "date": "2026-10-25",
+          "album_id": "165044"
+        },
+        {
+          "type": "release",
+          "date": "2026-10-25",
+          "album_id": "165152"
+        },
+        {
           "type": "milestone",
           "date": "2026-10-25",
           "label": {
@@ -78,6 +114,11 @@
             "zh": "M3-2026秋 出展"
           },
           "category": "release"
+        },
+        {
+          "type": "release",
+          "date": "2026-10-24",
+          "album_id": "DIG-YY-003"
         },
         {
           "type": "release",
@@ -245,6 +286,22 @@
           "type": "release",
           "date": "2026-06-22",
           "album_id": "DIG-YY-002"
+        },
+        {
+          "type": "release",
+          "date": "2026-06-20",
+          "album_id": "DIG-SINGLE-059"
+        },
+        {
+          "type": "milestone",
+          "date": "2026-06-03",
+          "label": {
+            "ja": "「ヌイグルミーツ」Music Video 公開（Movie: 西依）",
+            "en": "\"Nuigurumeets\" music video premiered (movie by 西依)",
+            "zh": "「ヌイグルミーツ」MV 公開（Movie：西依）"
+          },
+          "category": "media",
+          "link": "https://youtu.be/28MW05hpb_g"
         },
         {
           "type": "release",
@@ -3897,6 +3954,6 @@
       ]
     }
   ],
-  "total_releases": 658,
-  "total_milestones": 44
+  "total_releases": 665,
+  "total_milestones": 46
 }

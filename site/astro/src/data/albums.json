@@ -16879,7 +16879,7 @@
       "size": 60224
     },
     "sources": {
-      "vgmdb": null
+      "vgmdb": "https://vgmdb.net/album/159618"
     },
     "external_links": {}
   },
@@ -16906,7 +16906,7 @@
       "size": 247986
     },
     "sources": {
-      "vgmdb": null
+      "vgmdb": "https://vgmdb.net/album/160579"
     },
     "external_links": {}
   },
@@ -17014,7 +17014,7 @@
       "size": 416639
     },
     "sources": {
-      "vgmdb": null
+      "vgmdb": "https://vgmdb.net/album/159408"
     },
     "external_links": {}
   },
@@ -17024,7 +17024,7 @@
     "title_romaji": "Note.",
     "title_en": null,
     "release_date": "2026-04-26",
-    "catalog": "UNKNOWN",
+    "catalog": "MOTT-15",
     "event": null,
     "format": "CD",
     "publisher": null,
@@ -17041,7 +17041,7 @@
       "size": 113146
     },
     "sources": {
-      "vgmdb": null
+      "vgmdb": "https://vgmdb.net/album/159892"
     },
     "external_links": {}
   },
@@ -17099,6 +17099,35 @@
     },
     "external_links": {
       "bandcamp": "https://hexacube.bandcamp.com/album/subculture-adventure"
+    }
+  },
+  {
+    "id": "DIG-SINGLE-059",
+    "title_jp": "スシロー新エリー都店へようこそ！",
+    "title_romaji": "Sushiro Shin Eridu-ten e Youkoso!",
+    "title_en": null,
+    "release_date": "2026-06-20",
+    "catalog": "TIE-IN",
+    "event": null,
+    "format": "Game/Anime tie-in",
+    "publisher": "HoYoverse",
+    "tracks_count": 1,
+    "her_tracks_count": 1,
+    "her_ratio": "all",
+    "roles": [
+      "Vocals"
+    ],
+    "display_role": "tiein",
+    "cover": {
+      "url": "covers/album/DIG-SINGLE-059.jpg",
+      "source": "local",
+      "size": 297702
+    },
+    "sources": {
+      "vgmdb": null
+    },
+    "external_links": {
+      "youtube": "https://youtu.be/6fOpyEwu2gY"
     }
   },
   {
@@ -17564,6 +17593,35 @@
     }
   },
   {
+    "id": "DIG-YY-003",
+    "title_jp": "電波的妄想美少女Q (Qちゃんカバー)",
+    "title_romaji": "Denpa-teki Mousou Bishoujo Q",
+    "title_en": "Denpa-Tic Imaginary Girl \"Q\" [Cover]",
+    "release_date": "2026-10-24",
+    "catalog": "TIE-IN",
+    "event": null,
+    "format": "Digital",
+    "publisher": null,
+    "tracks_count": 1,
+    "her_tracks_count": 1,
+    "her_ratio": "all",
+    "roles": [
+      "Vocals"
+    ],
+    "display_role": "tiein",
+    "cover": {
+      "url": "covers/album/DIG-YY-003.jpg",
+      "source": "local",
+      "size": 181703
+    },
+    "sources": {
+      "vgmdb": null
+    },
+    "external_links": {
+      "apple_music": "https://music.apple.com/jp/album/6824845816"
+    }
+  },
+  {
     "id": "164850",
     "title_jp": "シュガーランデヴー / ななひら & 七柊",
     "title_romaji": "Sugar Rendezvous / Nanahira & Nanahi",
@@ -17627,7 +17685,7 @@
     "title_romaji": null,
     "title_en": "Love Palette!",
     "release_date": "2026-10-25",
-    "catalog": "UNKNOWN",
+    "catalog": "LOVE-0001",
     "event": "M3-58",
     "format": "CD",
     "publisher": "ちょこっとだけ",
@@ -17644,7 +17702,7 @@
       "size": 197509
     },
     "sources": {
-      "vgmdb": null
+      "vgmdb": "https://vgmdb.net/album/165126"
     },
     "external_links": {
       "official": "https://chokottodake.booth.pm/items/8997752"
@@ -17677,6 +17735,149 @@
     },
     "external_links": {
       "youtube": "https://www.youtube.com/watch?v=vGcGcniU8yE"
+    }
+  },
+  {
+    "id": "165044",
+    "title_jp": "春が手を振る",
+    "title_romaji": "Haru ga Te wo Furu",
+    "title_en": null,
+    "release_date": "2026-10-25",
+    "catalog": "FRTN-001",
+    "event": "M3-58",
+    "format": "CD",
+    "publisher": "Fratino",
+    "tracks_count": 6,
+    "her_tracks_count": 1,
+    "her_ratio": "some",
+    "roles": [
+      "Vocals"
+    ],
+    "display_role": "guest",
+    "cover": {
+      "url": "covers/album/165044.jpg",
+      "source": "local",
+      "size": 263972
+    },
+    "sources": {
+      "vgmdb": "https://vgmdb.net/album/165044"
+    },
+    "external_links": {
+      "youtube": "https://youtu.be/4l5lryaSyyg"
+    }
+  },
+  {
+    "id": "165152",
+    "title_jp": "もしもユートピア / 黒魔",
+    "title_romaji": "Moshimo Utopia / Chroma",
+    "title_en": null,
+    "release_date": "2026-10-25",
+    "catalog": "CHRO-0008",
+    "event": "M3-58",
+    "format": "2 CD",
+    "publisher": "Chroma",
+    "tracks_count": 30,
+    "her_tracks_count": 1,
+    "her_ratio": "some",
+    "roles": [
+      "Featured Artist"
+    ],
+    "display_role": "guest",
+    "cover": {
+      "url": "covers/album/165152.jpg",
+      "source": "local",
+      "size": 52239
+    },
+    "sources": {
+      "vgmdb": "https://vgmdb.net/album/165152"
+    },
+    "external_links": {}
+  },
+  {
+    "id": "165399",
+    "title_jp": "GROTESQQQUE SONGS & ORIGINAL SOUNDTRACK",
+    "title_romaji": null,
+    "title_en": null,
+    "release_date": "2026-11-06",
+    "catalog": "KSCL-3662~4",
+    "event": null,
+    "format": "3 CD",
+    "publisher": "NeOFRONT (Sony Music Labels)",
+    "tracks_count": 50,
+    "her_tracks_count": 2,
+    "her_ratio": "some",
+    "roles": [
+      "Vocals"
+    ],
+    "display_role": "tiein",
+    "cover": {
+      "url": "covers/album/165399.jpg",
+      "source": "local",
+      "size": 546023
+    },
+    "sources": {
+      "vgmdb": "https://vgmdb.net/album/165399"
+    },
+    "external_links": {
+      "official": "https://movie-gtq123.com/"
+    }
+  },
+  {
+    "id": "DIG-COV-003",
+    "title_jp": "パジャマパーティーズのうた / P丸様。× ななひら × 露李板ののの子",
+    "title_romaji": "Pajama Parties no Uta",
+    "title_en": null,
+    "release_date": "2026-11-22",
+    "catalog": "N/A",
+    "event": null,
+    "format": "MV",
+    "publisher": "P丸様。",
+    "tracks_count": 1,
+    "her_tracks_count": 1,
+    "her_ratio": "all",
+    "roles": [
+      "Vocals"
+    ],
+    "display_role": "guest",
+    "cover": {
+      "url": "https://img.youtube.com/vi/39AILaBeV44/maxresdefault.jpg",
+      "source": "manual"
+    },
+    "sources": {
+      "vgmdb": null
+    },
+    "external_links": {
+      "youtube": "https://youtu.be/39AILaBeV44"
+    }
+  },
+  {
+    "id": "DIG-SINGLE-060",
+    "title_jp": "Tomato Time!",
+    "title_romaji": "Tomato Time!",
+    "title_en": null,
+    "release_date": "2026-12-05",
+    "catalog": "TIE-IN",
+    "event": null,
+    "format": "Game/Anime tie-in",
+    "publisher": "SUNBORN / HAOPLAY",
+    "tracks_count": 1,
+    "her_tracks_count": 1,
+    "her_ratio": "all",
+    "roles": [
+      "Vocals"
+    ],
+    "display_role": "tiein",
+    "cover": {
+      "url": "covers/album/DIG-SINGLE-060.jpg",
+      "source": "local",
+      "size": 205412
+    },
+    "sources": {
+      "vgmdb": null
+    },
+    "external_links": {
+      "youtube": "https://youtu.be/qdlmYvYZvXo",
+      "official": "https://gf2.haoplay.com/"
     }
   }
 ]
